@@ -196,6 +196,14 @@ object ExpressionMappings {
     Sig[MakeDate](MAKE_DATE),
     Sig[MakeTimestamp](MAKE_TIMESTAMP),
     Sig[MakeYMInterval](MAKE_YM_INTERVAL),
+    Sig[CurrentDate](CURRENT_DATE),
+    Sig[CurrentTimestamp](CURRENT_TIMESTAMP),
+    Sig[CurrentTimeZone](CURRENT_TIMEZONE),
+    Sig[LocalTimestamp](LOCAL_TIMESTAMP),
+    Sig[MakeDTInterval](MAKE_DT_INTERVAL),
+    Sig[MakeInterval](MAKE_INTERVAL),
+    Sig[SessionWindow](SESSION_WINDOW),
+    Sig[TimeWindow](TIME_WINDOW),
     Sig[ToUTCTimestamp](TO_UTC_TIMESTAMP),
     Sig[FromUTCTimestamp](FROM_UTC_TIMESTAMP),
     Sig[UnixSeconds](UNIX_SECONDS),
@@ -348,7 +356,10 @@ object ExpressionMappings {
     Sig[NullIf](NULLIF),
     Sig[Nvl](NVL),
     Sig[Nvl2](NVL2),
-    Sig[Right](RIGHT)
+    Sig[Right](RIGHT),
+    Sig[Now](NOW),
+    Sig[ParseToDate](TO_DATE),
+    Sig[ParseToTimestamp](TO_TIMESTAMP)
   ) ++ SparkShimLoader.getSparkShims.runtimeReplaceableExpressionMappings
 
   def blacklistExpressionMap: Map[Class[_], String] = {
