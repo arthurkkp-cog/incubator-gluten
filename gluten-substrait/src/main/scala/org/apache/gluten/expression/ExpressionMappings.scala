@@ -205,6 +205,12 @@ object ExpressionMappings {
     Sig[MillisToTimestamp](TIMESTAMP_MILLIS),
     Sig[MicrosToTimestamp](TIMESTAMP_MICROS),
     Sig[PreciseTimestampConversion](PRECYSE_TIMESTAMP_CONVERSION),
+    Sig[CurrentDate](CURRENT_DATE_FUNC),
+    Sig[CurrentTimestamp](CURRENT_TIMESTAMP_FUNC),
+    Sig[CurrentTimeZone](CURRENT_TIMEZONE),
+    Sig[LocalTimestamp](LOCAL_TIMESTAMP),
+    Sig[Now](NOW),
+    Sig[MakeDTInterval](MAKE_DT_INTERVAL),
     // JSON functions
     Sig[GetJsonObject](GET_JSON_OBJECT),
     Sig[LengthOfJsonArray](JSON_ARRAY_LENGTH),
@@ -348,7 +354,10 @@ object ExpressionMappings {
     Sig[NullIf](NULLIF),
     Sig[Nvl](NVL),
     Sig[Nvl2](NVL2),
-    Sig[Right](RIGHT)
+    Sig[Right](RIGHT),
+    Sig[ParseToDate](TO_DATE),
+    Sig[ParseToTimestamp](TO_TIMESTAMP),
+    Sig[MakeInterval](MAKE_INTERVAL)
   ) ++ SparkShimLoader.getSparkShims.runtimeReplaceableExpressionMappings
 
   def blacklistExpressionMap: Map[Class[_], String] = {

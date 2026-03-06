@@ -99,21 +99,21 @@
 | Spark Functions     | Spark Expressions                    | Status   | Restrictions   |
 |---------------------|--------------------------------------|----------|----------------|
 | add_months          | AddMonths                            | S        |                |
-| convert_timezone    | ConvertTimezone                      |          |                |
-| curdate             | CurDateExpressionBuilder             |          |                |
-| current_date        | CurrentDate                          |          |                |
-| current_timestamp   | CurrentTimestamp                     |          |                |
-| current_timezone    | CurrentTimeZone                      |          |                |
+| convert_timezone    | ConvertTimezone                      | S        |                |
+| curdate             | CurDateExpressionBuilder             | S        |                |
+| current_date        | CurrentDate                          | S        |                |
+| current_timestamp   | CurrentTimestamp                     | S        |                |
+| current_timezone    | CurrentTimeZone                      | S        |                |
 | date_add            | DateAdd                              | S        |                |
 | date_diff           | DateDiff                             | S        |                |
 | date_format         | DateFormatClass                      | S        |                |
 | date_from_unix_date | DateFromUnixDate                     | S        |                |
-| date_part           | DatePartExpressionBuilder            |          |                |
+| date_part           | DatePartExpressionBuilder            | S        |                |
 | date_sub            | DateSub                              | S        |                |
 | date_trunc          | TruncTimestamp                       | S        |                |
 | dateadd             | DateAdd                              | S        |                |
 | datediff            | DateDiff                             | S        |                |
-| datepart            | DatePartExpressionBuilder            |          |                |
+| datepart            | DatePartExpressionBuilder            | S        |                |
 | day                 | DayOfMonth                           | S        |                |
 | dayofmonth          | DayOfMonth                           | S        |                |
 | dayofweek           | DayOfWeek                            | S        |                |
@@ -123,33 +123,33 @@
 | from_utc_timestamp  | FromUTCTimestamp                     | S        |                |
 | hour                | Hour                                 | S        |                |
 | last_day            | LastDay                              | S        |                |
-| localtimestamp      | LocalTimestamp                       |          |                |
+| localtimestamp      | LocalTimestamp                       | S        |                |
 | make_date           | MakeDate                             | S        |                |
-| make_dt_interval    | MakeDTInterval                       |          |                |
-| make_interval       | MakeInterval                         |          |                |
+| make_dt_interval    | MakeDTInterval                       | S        |                |
+| make_interval       | MakeInterval                         | S        |                |
 | make_timestamp      | MakeTimestamp                        | S        |                |
-| make_timestamp_ltz  | MakeTimestampLTZExpressionBuilder    |          |                |
-| make_timestamp_ntz  | MakeTimestampNTZExpressionBuilder    |          |                |
+| make_timestamp_ltz  | MakeTimestampLTZExpressionBuilder    | S        |                |
+| make_timestamp_ntz  | MakeTimestampNTZExpressionBuilder    | S        |                |
 | make_ym_interval    | MakeYMInterval                       | S        |                |
 | minute              | Minute                               | S        |                |
 | month               | Month                                | S        |                |
 | months_between      | MonthsBetween                        | S        |                |
 | next_day            | NextDay                              | S        |                |
-| now                 | Now                                  |          |                |
+| now                 | Now                                  | S        |                |
 | quarter             | Quarter                              | S        |                |
 | second              | Second                               | S        |                |
-| session_window      | SessionWindow                        |          |                |
+| session_window      | SessionWindow                        | S        |                |
 | timestamp_micros    | MicrosToTimestamp                    | S        |                |
 | timestamp_millis    | MillisToTimestamp                    | S        |                |
 | timestamp_seconds   | SecondsToTimestamp                   | PS       |                |
-| to_date             | ParseToDate                          |          |                |
-| to_timestamp        | ParseToTimestamp                     |          |                |
-| to_timestamp_ltz    | ParseToTimestampLTZExpressionBuilder |          |                |
-| to_timestamp_ntz    | ParseToTimestampNTZExpressionBuilder |          |                |
+| to_date             | ParseToDate                          | S        |                |
+| to_timestamp        | ParseToTimestamp                     | S        |                |
+| to_timestamp_ltz    | ParseToTimestampLTZExpressionBuilder | S        |                |
+| to_timestamp_ntz    | ParseToTimestampNTZExpressionBuilder | S        |                |
 | to_unix_timestamp   | ToUnixTimestamp                      | PS       |                |
 | to_utc_timestamp    | ToUTCTimestamp                       | S        |                |
 | trunc               | TruncDate                            | S        |                |
-| try_to_timestamp    | TryToTimestampExpressionBuilder      |          |                |
+| try_to_timestamp    | TryToTimestampExpressionBuilder      | S        |                |
 | unix_date           | UnixDate                             | S        |                |
 | unix_micros         | UnixMicros                           | S        |                |
 | unix_millis         | UnixMillis                           | S        |                |
@@ -157,8 +157,8 @@
 | unix_timestamp      | UnixTimestamp                        | S        |                |
 | weekday             | WeekDay                              | S        |                |
 | weekofyear          | WeekOfYear                           | S        |                |
-| window              | TimeWindow                           |          |                |
-| window_time         | WindowTime                           |          |                |
+| window              | TimeWindow                           | S        |                |
+| window_time         | WindowTime                           | S        |                |
 | year                | Year                                 | S        |                |
 
 ## Hash Functions
